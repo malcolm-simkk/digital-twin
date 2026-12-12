@@ -1,5 +1,7 @@
 # digital-twin
 
+English | [简体中文](README.zh-CN.md)
+
 A Claude skill that turns Claude into **your digital twin**: a smarter, better-informed
 version of you that decides like you, writes like you, and argues with you when you're wrong.
 
@@ -20,6 +22,8 @@ Copy the `digital-twin/` folder into your skills directory:
 - **Claude Code:** `~/.claude/skills/digital-twin/`
 - **Claude app:** zip the folder and upload it as a skill (Settings > Capabilities > Skills,
   where your plan allows it)
+
+A Chinese version of the skill is in `digital-twin-zh/` (see [README.zh-CN.md](README.zh-CN.md)). Both can be installed side by side.
 
 ## Files
 
